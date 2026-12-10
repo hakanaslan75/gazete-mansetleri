@@ -1,19 +1,19 @@
 {
- "guncelleme": "2026-12-09T15:00:21.912Z",
+ "guncelleme": "2026-12-10T16:57:01.639Z",
  "gazeteler": [
   {
    "id": "hurriyet",
    "ad": "Hürriyet",
-   "tarih": "2026-12-09",
-   "kucuk": "https://i2.haber7.net/haber7/gazete/hurriyet/medium_091226_0800.jpg",
-   "buyuk": "https://i2.haber7.net/haber7/gazete/hurriyet/big_091226_0800.jpg"
+   "tarih": "2026-12-10",
+   "kucuk": "https://i2.haber7.net/haber7/gazete/hurriyet/medium_101226_0800.jpg",
+   "buyuk": "https://i2.haber7.net/haber7/gazete/hurriyet/big_101226_0800.jpg"
   },
   {
    "id": "sabah",
    "ad": "Sabah",
-   "tarih": "2026-12-09",
-   "kucuk": "https://i2.haber7.net/haber7/gazete/sabah/medium_091226_0800.jpg",
-   "buyuk": "https://i2.haber7.net/haber7/gazete/sabah/big_091226_0800.jpg"
+   "tarih": "2026-12-10",
+   "kucuk": "https://i2.haber7.net/haber7/gazete/sabah/medium_101226_0800.jpg",
+   "buyuk": "https://i2.haber7.net/haber7/gazete/sabah/big_101226_0800.jpg"
   },
   {
    "id": "nefes",
@@ -39,23 +39,23 @@
   {
    "id": "turkgun",
    "ad": "Türkgün",
-   "tarih": "2026-12-09",
-   "kucuk": "https://i2.haber7.net/haber7/gazete/turkgun/medium_091226_0800.jpg",
-   "buyuk": "https://i2.haber7.net/haber7/gazete/turkgun/big_091226_0800.jpg"
+   "tarih": "2026-12-10",
+   "kucuk": "https://i2.haber7.net/haber7/gazete/turkgun/medium_101226_0800.jpg",
+   "buyuk": "https://i2.haber7.net/haber7/gazete/turkgun/big_101226_0800.jpg"
   },
   {
    "id": "turkiye",
    "ad": "Türkiye",
-   "tarih": "2026-12-09",
-   "kucuk": "https://i2.haber7.net/haber7/gazete/turkiye/medium_091226_0800.jpg",
-   "buyuk": "https://i2.haber7.net/haber7/gazete/turkiye/big_091226_0800.jpg"
+   "tarih": "2026-12-10",
+   "kucuk": "https://i2.haber7.net/haber7/gazete/turkiye/medium_101226_0800.jpg",
+   "buyuk": "https://i2.haber7.net/haber7/gazete/turkiye/big_101226_0800.jpg"
   },
   {
    "id": "yeni-safak",
    "ad": "Yeni Şafak",
-   "tarih": "2026-12-09",
-   "kucuk": "https://i2.haber7.net/haber7/gazete/yeni-safak/medium_091226_0800.jpg",
-   "buyuk": "https://i2.haber7.net/haber7/gazete/yeni-safak/big_091226_0800.jpg"
+   "tarih": "2026-12-10",
+   "kucuk": "https://i2.haber7.net/haber7/gazete/yeni-safak/medium_101226_0800.jpg",
+   "buyuk": "https://i2.haber7.net/haber7/gazete/yeni-safak/big_101226_0800.jpg"
   },
   {
    "id": "karar",
@@ -67,37 +67,37 @@
   {
    "id": "yeni-akit",
    "ad": "Yeni Akit",
-   "tarih": "2026-12-09",
-   "kucuk": "https://i2.haber7.net/haber7/gazete/yeni-akit/medium_091226_0800.jpg",
-   "buyuk": "https://i2.haber7.net/haber7/gazete/yeni-akit/big_091226_0800.jpg"
+   "tarih": "2026-12-10",
+   "kucuk": "https://i2.haber7.net/haber7/gazete/yeni-akit/medium_101226_0800.jpg",
+   "buyuk": "https://i2.haber7.net/haber7/gazete/yeni-akit/big_101226_0800.jpg"
   },
   {
    "id": "aksam",
    "ad": "Akşam",
-   "tarih": "2026-12-09",
-   "kucuk": "https://i2.haber7.net/haber7/gazete/aksam/medium_091226_0800.jpg",
-   "buyuk": "https://i2.haber7.net/haber7/gazete/aksam/big_091226_0800.jpg"
+   "tarih": "2026-12-10",
+   "kucuk": "https://i2.haber7.net/haber7/gazete/aksam/medium_101226_0800.jpg",
+   "buyuk": "https://i2.haber7.net/haber7/gazete/aksam/big_101226_0800.jpg"
   },
   {
    "id": "milliyet",
    "ad": "Milliyet",
-   "tarih": "2026-12-09",
-   "kucuk": "https://i2.haber7.net/haber7/gazete/milliyet/medium_091226_0800.jpg",
-   "buyuk": "https://i2.haber7.net/haber7/gazete/milliyet/big_091226_0800.jpg"
+   "tarih": "2026-12-10",
+   "kucuk": "https://i2.haber7.net/haber7/gazete/milliyet/medium_101226_0800.jpg",
+   "buyuk": "https://i2.haber7.net/haber7/gazete/milliyet/big_101226_0800.jpg"
   },
   {
    "id": "milli-gazete",
    "ad": "Milli Gazete",
-   "tarih": "2026-12-09",
-   "kucuk": "https://i2.haber7.net/haber7/gazete/milli-gazete/medium_091226_0800.jpg",
-   "buyuk": "https://i2.haber7.net/haber7/gazete/milli-gazete/big_091226_0800.jpg"
+   "tarih": "2026-12-10",
+   "kucuk": "https://i2.haber7.net/haber7/gazete/milli-gazete/medium_101226_0800.jpg",
+   "buyuk": "https://i2.haber7.net/haber7/gazete/milli-gazete/big_101226_0800.jpg"
   },
   {
    "id": "aydinlik",
    "ad": "Aydınlık",
-   "tarih": "2026-12-09",
-   "kucuk": "https://i2.haber7.net/haber7/gazete/aydinlik/medium_091226_0800.jpg",
-   "buyuk": "https://i2.haber7.net/haber7/gazete/aydinlik/big_091226_0800.jpg"
+   "tarih": "2026-12-10",
+   "kucuk": "https://i2.haber7.net/haber7/gazete/aydinlik/medium_101226_0800.jpg",
+   "buyuk": "https://i2.haber7.net/haber7/gazete/aydinlik/big_101226_0800.jpg"
   },
   {
    "id": "birgun",
@@ -116,9 +116,9 @@
   {
    "id": "dirilis-postasi",
    "ad": "Diriliş Postası",
-   "tarih": "2026-12-09",
-   "kucuk": "https://i2.haber7.net/haber7/gazete/dirilis-postasi/medium_091226_0800.jpg",
-   "buyuk": "https://i2.haber7.net/haber7/gazete/dirilis-postasi/big_091226_0800.jpg"
+   "tarih": "2026-12-10",
+   "kucuk": "https://i2.haber7.net/haber7/gazete/dirilis-postasi/medium_101226_0800.jpg",
+   "buyuk": "https://i2.haber7.net/haber7/gazete/dirilis-postasi/big_101226_0800.jpg"
   },
   {
    "id": "yeni-asya",
@@ -130,23 +130,23 @@
   {
    "id": "yenicag",
    "ad": "Yeniçağ",
-   "tarih": "2026-12-09",
-   "kucuk": "https://i2.haber7.net/haber7/gazete/yenicag/medium_091226_0800.jpg",
-   "buyuk": "https://i2.haber7.net/haber7/gazete/yenicag/big_091226_0800.jpg"
+   "tarih": "2026-12-10",
+   "kucuk": "https://i2.haber7.net/haber7/gazete/yenicag/medium_101226_0800.jpg",
+   "buyuk": "https://i2.haber7.net/haber7/gazete/yenicag/big_101226_0800.jpg"
   },
   {
    "id": "yenibirlik",
    "ad": "YeniBirlik",
-   "tarih": "2026-12-09",
-   "kucuk": "https://i2.haber7.net/haber7/gazete/yeni-birlik/medium_091226_0800.jpg",
-   "buyuk": "https://i2.haber7.net/haber7/gazete/yeni-birlik/big_091226_0800.jpg"
+   "tarih": "2026-12-10",
+   "kucuk": "https://i2.haber7.net/haber7/gazete/yeni-birlik/medium_101226_0800.jpg",
+   "buyuk": "https://i2.haber7.net/haber7/gazete/yeni-birlik/big_101226_0800.jpg"
   },
   {
    "id": "takvim",
    "ad": "Takvim",
-   "tarih": "2026-12-09",
-   "kucuk": "https://i2.haber7.net/haber7/gazete/takvim-gazetesi/medium_091226_0800.jpg",
-   "buyuk": "https://i2.haber7.net/haber7/gazete/takvim-gazetesi/big_091226_0800.jpg"
+   "tarih": "2026-12-10",
+   "kucuk": "https://i2.haber7.net/haber7/gazete/takvim-gazetesi/medium_101226_0800.jpg",
+   "buyuk": "https://i2.haber7.net/haber7/gazete/takvim-gazetesi/big_101226_0800.jpg"
   },
   {
    "id": "posta",
@@ -158,30 +158,30 @@
   {
    "id": "dunya",
    "ad": "Dünya",
-   "tarih": "2026-12-09",
-   "kucuk": "https://i2.haber7.net/haber7/gazete/dunya/medium_091226_0800.jpg",
-   "buyuk": "https://i2.haber7.net/haber7/gazete/dunya/big_091226_0800.jpg"
+   "tarih": "2026-12-10",
+   "kucuk": "https://i2.haber7.net/haber7/gazete/dunya/medium_101226_0800.jpg",
+   "buyuk": "https://i2.haber7.net/haber7/gazete/dunya/big_101226_0800.jpg"
   },
   {
    "id": "milat",
    "ad": "Milat",
-   "tarih": "2026-12-09",
-   "kucuk": "https://i2.haber7.net/haber7/gazete/milat/medium_091226_0800.jpg",
-   "buyuk": "https://i2.haber7.net/haber7/gazete/milat/big_091226_0800.jpg"
+   "tarih": "2026-12-10",
+   "kucuk": "https://i2.haber7.net/haber7/gazete/milat/medium_101226_0800.jpg",
+   "buyuk": "https://i2.haber7.net/haber7/gazete/milat/big_101226_0800.jpg"
   },
   {
    "id": "fanatik",
    "ad": "Fanatik",
-   "tarih": "2026-12-09",
-   "kucuk": "https://i2.haber7.net/haber7/gazete/fanatik/medium_091226_0800.jpg",
-   "buyuk": "https://i2.haber7.net/haber7/gazete/fanatik/big_091226_0800.jpg"
+   "tarih": "2026-12-10",
+   "kucuk": "https://i2.haber7.net/haber7/gazete/fanatik/medium_101226_0800.jpg",
+   "buyuk": "https://i2.haber7.net/haber7/gazete/fanatik/big_101226_0800.jpg"
   },
   {
    "id": "fotomac",
    "ad": "Fotomaç",
-   "tarih": "2026-12-09",
-   "kucuk": "https://i2.haber7.net/haber7/gazete/fotomac/medium_091226_0800.jpg",
-   "buyuk": "https://i2.haber7.net/haber7/gazete/fotomac/big_091226_0800.jpg"
+   "tarih": "2026-12-10",
+   "kucuk": "https://i2.haber7.net/haber7/gazete/fotomac/medium_101226_0800.jpg",
+   "buyuk": "https://i2.haber7.net/haber7/gazete/fotomac/big_101226_0800.jpg"
   },
   {
    "id": "korkusuz",
@@ -228,9 +228,9 @@
   {
    "id": "dogru-haber",
    "ad": "Doğru Haber",
-   "tarih": "2026-12-09",
-   "kucuk": "https://i2.haber7.net/haber7/gazete/dogru-haber/medium_091226_0800.jpg",
-   "buyuk": "https://i2.haber7.net/haber7/gazete/dogru-haber/big_091226_0800.jpg"
+   "tarih": "2026-12-10",
+   "kucuk": "https://i2.haber7.net/haber7/gazete/dogru-haber/medium_101226_0800.jpg",
+   "buyuk": "https://i2.haber7.net/haber7/gazete/dogru-haber/big_101226_0800.jpg"
   }
  ]
 }
